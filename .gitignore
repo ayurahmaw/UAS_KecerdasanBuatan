@@ -1,0 +1,19 @@
+# Lingkungan virtual & cache
+.venv-tugas/
+scripts/__pycache__/
+__pycache__/
+*.pyc
+
+# Materi kuliah (tidak dipublikasikan)
+Deskripsi Tugas Umum AI untuk Teknik Elektro-v2 (1).pdf
+Topik D Penjadwalan Baterai Microgrid dengan RNN-v2.pdf
+Tugas_EE_AI_Mahasiswa.pdf
+Tugas_EE_AI_Mahasiswa-23-33.pdf
+
+# Log & berkas kerja lokal
+logs/
+.commandcode/
+scripts/
+
+# Sistem operasi
+.DS_Store

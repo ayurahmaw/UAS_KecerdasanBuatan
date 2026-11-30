@@ -1,0 +1,9 @@
+varian,kelompok,savings capture (%),simpangan baku,melanggar sebelum perbaikan (%)
+BiGRU + penalti (utama),ablasi bawaan,84.93,0.57,29.5
+GRU searah,ablasi bawaan,67.80,0.57,26.8
+BiLSTM,ablasi bawaan,86.54,0.68,16.9
+BiGRU tanpa penalti (lam=0),ablasi bawaan,91.01,0.12,94.0
+BiGRU penalti kuat (lam=5),ablasi bawaan,73.25,0.92,2.5
+BiGRU data 500,ablasi bawaan,85.31,0.61,31.8
+epochs=40,variasi sendiri,89.13,0.04,20.2
+epochs=40 batch=32,variasi sendiri,86.12,0.36,19.9
